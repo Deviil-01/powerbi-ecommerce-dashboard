@@ -1,0 +1,5 @@
+Total Sales = SUM(Orders[Sales])
+Total Profit = SUM(Orders[Profit])
+Total Orders = DISTINCTCOUNT(Orders[Order_ID])
+Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
+Average Order Value = DIVIDE([Total Sales], [Total Orders], 0)
